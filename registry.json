@@ -3256,7 +3256,7 @@
       "name": "AIStudio2API",
       "description": "Port of Mag1cFall/AIStudio2API as a native CLIProxyAPI plugin. Proxies Google AI Studio Playground & Build models (Gemini 3.8 Flash, Build, Veo, Imagen, TTS) via in-process SpiderMonkey BotGuard WAA VM.",
       "author": "jianli9158 (Upstream: Mag1cFall)",
-      "version": "1.3.1",
+      "version": "1.6.1",
       "repository": "https://github.com/jianli9158/cpa-plugin-aistudio2api",
       "homepage": "https://github.com/jianli9158/cpa-plugin-aistudio2api",
       "license": "MIT",
@@ -3426,7 +3426,7 @@
       "name": "Gemini-Web2API",
       "description": "Port of Mag1cFall/Gemini-Web2API as a native CLIProxyAPI plugin. Proxies Google Gemini Web (Gemini 3.0 Pro/Flash/Thinking, Image, Video, Music, Deep Research, Canvas, TTS/STT) via Chrome 131 TLS/HTTP2 fingerprint emulation, automatic Cookie rotation, and keyless Guest sessions into OpenAI Chat, Responses, Claude Messages, and Gemini Native protocols.",
       "author": "jianli9158 (Upstream: Mag1cFall)",
-      "version": "1.0.0",
+      "version": "1.3.5",
       "repository": "https://github.com/jianli9158/cpa-plugin-gemini-web2api",
       "homepage": "https://github.com/jianli9158/cpa-plugin-gemini-web2api",
       "license": "MIT",
@@ -5427,6 +5427,70 @@
       },
       "repository": "https://github.com/yanranxiaoxi/cpa-plugin-keycordon",
       "logo": "https://raw.githubusercontent.com/yanranxiaoxi/cpa-plugin-keycordon/main/assets/logo.png"
+    },
+    {
+      "id": "cpa-aiwork",
+      "name": "CPA AiWork",
+      "description": "AiWork (DTCoder) provider plugin for CLIProxyAPI: device-code browser login with token, router-key and auth-pool validation, CN/Overseas login capture, OAuth token rotation, OpenAI-compatible gateway forwarding, quota snapshots, daily auto check-in scheduling (CN site), account profile backfill, JSON account transfer, and a built-in control panel.",
+      "author": "nuoyazhizhou",
+      "version": "0.3.13",
+      "repository": "https://github.com/nuoyazhizhou/cpa-aiwork",
+      "logo": "https://avatars.githubusercontent.com/u/36984934?s=64&v=4",
+      "homepage": "https://github.com/nuoyazhizhou/cpa-aiwork",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "OAuth",
+        "Check-in",
+        "AiWork",
+        "DTCoder"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "AiWork（DTCoder）provider 插件：设备码浏览器登录（含 token 校验、Router Key 换取与入池确认）、CN/海外站点登录态捕获、OAuth 令牌轮换与续期、OpenAI 兼容网关转发、额度快照、每日自动签到（国内站点）、账号资料回填（昵称/脱敏邮箱/手机号）、JSON 账号批量导入导出，并内置 WorkBuddy 风格控制面板。"
+        }
+      }
+    },
+    {
+      "id": "account-transfer",
+      "name": "CPA Account Transfer",
+      "description": "Export selected file-backed accounts and preview imports between signed-in CPA dashboards. Native dashboard requires a matching bridge. Exports are unencrypted.",
+      "author": "kazimshah39",
+      "version": "0.7.0",
+      "repository": "https://github.com/kazimshah39/cpa-plugin-account-transfer",
+      "homepage": "https://github.com/kazimshah39/cpa-plugin-account-transfer",
+      "license": "MIT",
+      "tags": [
+        "management",
+        "migration"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "在已登录的 CPA 控制台之间导出选定的文件型账号，并预览导入结果。原生控制台需要匹配的桥接组件。导出文件为未加密格式。"
+        }
+      }
+    },
+    {
+      "id": "cpa-awsquick",
+      "name": "Amazon Quick (AWS Quick)",
+      "description": "Adds Amazon Quick as a provider: 4-mode OAuth (Social / Enterprise / Gateway / Social-Gateway), Claude Messages passthrough, client tool bridging, quota and scheduler support.",
+      "author": "patch7337",
+      "repository": "https://github.com/patch7337/cpa-awsquick",
+      "logo": "https://raw.githubusercontent.com/patch7337/cpa-awsquick/main/logo.png",
+      "homepage": "https://github.com/patch7337/cpa-awsquick",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Claude",
+        "OAuth",
+        "Quota",
+        "Scheduler"
+      ],
+      "locales": {
+        "zh-CN": {
+          "description": "接入 Amazon Quick 的提供方插件：Social / Enterprise / Gateway / Social-Gateway 四种 OAuth 模式，Claude Messages 原生直通，客户端工具桥接，配额与调度支持。"
+        }
+      }
     }
   ]
 }
